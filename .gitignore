@@ -1,0 +1,4 @@
+build/
+.pio/
+perigee_layout.json
+validation_report.json
